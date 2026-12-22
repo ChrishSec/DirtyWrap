@@ -1,6 +1,6 @@
 # DirtyWrap PoC
 
-Local privesc for **CVE-2026-145930** (Dirty Wrap). Uses kTLS to stomp `/bin/su` in the page cache and exec it for root. Memory only — disk `su` stays untouched.
+Local privesc for **CVE-2026-145930** (Dirty Wrap). Uses kTLS to stomp `/bin/su` in the page cache and exec it for root. Memory only - disk `su` stays untouched.
 
 Repo: **https://github.com/ChrishSec/DirtyWrap**
 
@@ -48,7 +48,6 @@ Kernel kTLS bug: splice file data into an open TLS record, `send` with `MSG_MORE
 
 Upstream fix landed in stable lines like **6.1.195**, **6.6.165**, **6.12.122**, **6.18.68**, **7.3.9** — your distro may differ; check the package you actually run.
 
-- [Technical overview](docs/CVE-2026-145930_DirtyWrap_Technical_Overview.md)
 - [Red Hat](https://access.redhat.com/security/cve/cve-2026-145930)
 - [Ubuntu](https://ubuntu.com/security/CVE-2026-145930)
 - [CVE record](https://www.cve.org/CVERecord?id=CVE-2026-145930)
