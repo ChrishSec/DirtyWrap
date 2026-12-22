@@ -58,7 +58,7 @@ Use only on systems you own or have permission to test. Don't point this at rand
 
 ## License
 
-**GNU GPL v3** — see [LICENSE](LICENSE).
+**GNU GPL v3** - see [LICENSE](LICENSE).
 
 ## Author
 
