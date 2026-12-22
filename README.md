@@ -36,17 +36,17 @@ echo 3 > /proc/sys/vm/drop_caches
 
 ## Results
 
-- **`root shell`** — chain worked; you're in via patched-in-cache `su`.
-- **`hang / no progress`** — probably patched, or `tls` didn't come up.
-- **`race path`** — older vuln kernels without `splice_to_socket`; may take a few runs.
+- **`root shell`** - chain worked; you're in via patched-in-cache `su`.
+- **`hang / no progress`** - probably patched, or `tls` didn't come up.
+- **`race path`** - older vuln kernels without `splice_to_socket`; may take a few runs.
 
-ARM/other arches aren't covered here — different shellcode.
+ARM/other arches aren't covered here - different shellcode.
 
 ## About CVE-2026-145930
 
 Kernel kTLS bug: splice file data into an open TLS record, `send` with `MSG_MORE`, bad cursor → write into read-only file's page cache. Local only.
 
-Upstream fix landed in stable lines like **6.1.195**, **6.6.165**, **6.12.122**, **6.18.68**, **7.3.9** — your distro may differ; check the package you actually run.
+Upstream fix landed in stable lines like **6.1.195**, **6.6.165**, **6.12.122**, **6.18.68**, **7.3.9** - your distro may differ; check the package you actually run.
 
 - [Red Hat](https://access.redhat.com/security/cve/cve-2026-145930)
 - [Ubuntu](https://ubuntu.com/security/CVE-2026-145930)
